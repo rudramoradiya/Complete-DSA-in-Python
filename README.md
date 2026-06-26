@@ -28,13 +28,7 @@
 * Each notebook provides detailed explanations along with practical code examples for better understanding.
 * These resources are designed to supplement learning and serve as a quick reference for DSA concepts.
   
-## **Connect with Me:**
-- **LinkedIn:** [@Alok Choudhary](https://linkedin.com/in/alok-choudhary9341776554)
-- **Twitter:** [@AlokChoudh78331](https://x.com/AlokChoudh78331?t=8zuH3jMz6KGa29bGpbuBzg&s=08)
-- **Instagram:** [@alokchoudhary__1](https://www.instagram.com/alokchoudhary__1?igsh=Z3dlcmJndHNvaHJw)
-
-
 ## Thanks
 =======
 # Complete-DSA-in-Python
->>>>>>> a9dfeea8db8d71bfdb9df639a0a53075f16c9d7f
+
