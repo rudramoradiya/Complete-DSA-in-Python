@@ -10,18 +10,18 @@ Whether you are prepping for interviews or building core software engineering sk
 
 Click on any topic to explore its implementations and notes:
 
-| No. | 📂 Topic | No. | 📂 Topic |
+| Index | Topic | Index | Topic |
 | :---: | :--- | :---: | :--- |
-| 1️⃣ | [Array & List](#-topic-overview) | 2️⃣ | [Classes & Objects](#-topic-overview) |
-| 3️⃣ | [Singly Linked List](#-topic-overview) | 4️⃣ | [Doubly Linked List](#-topic-overview) |
-| 5️⃣ | [Circular Linked List](#-topic-overview) | 6️⃣ | [Circular Doubly Linked List](#-topic-overview) |
-| 7️⃣ | [Stack](#-topic-overview) | 8️⃣ | [Queue](#-topic-overview) |
-| 9️⃣ | [Deque](#-topic-overview) | 🔟 | [Priority Queue](#-topic-overview) |
-| 11 | [Recursion](#-topic-overview) | 12 | [Tree](#-topic-overview) |
-| 13 | [Graph](#-topic-overview) | 14 | [Sorting](#-topic-overview) |
-| 15 | [Heap](#-topic-overview) | 16 | [Searching](#-topic-overview) |
-| 17 | [Hashing](#-topic-overview) | 18 | [Collision](#-topic-overview) |
-| 19 | [Time Complexity](#-topic-overview) | | |
+| 📂 01 | [Array & List](#-topic-overview) | 📂 02 | [Classes & Objects](#-topic-overview) |
+| 📂 03 | [Singly Linked List](#-topic-overview) | 📂 04 | [Doubly Linked List](#-topic-overview) |
+| 📂 05 | [Circular Linked List](#-topic-overview) | 📂 06 | [Circular Doubly Linked List](#-topic-overview) |
+| 📂 07 | [Stack](#-topic-overview) | 📂 08 | [Queue](#-topic-overview) |
+| 📂 09 | [Deque](#-topic-overview) | 📂 10 | [Priority Queue](#-topic-overview) |
+| 📂 11 | [Recursion](#-topic-overview) | 📂 12 | [Tree](#-topic-overview) |
+| 📂 13 | [Graph](#-topic-overview) | 📂 14 | [Sorting](#-topic-overview) |
+| 📂 15 | [Heap](#-topic-overview) | 📂 16 | [Searching](#-topic-overview) |
+| 📂 17 | [Hashing](#-topic-overview) | 📂 18 | [Collision](#-topic-overview) |
+| 📂 19 | [Time Complexity](#-topic-overview) | | ||
 
 ---
 
