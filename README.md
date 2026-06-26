@@ -1,34 +1,40 @@
-<<<<<<< HEAD
-# Data Structure and Algorithms in Python with Hand-Written Notes
+# 🚀 Data Structures & Algorithms in Python (with Hand-Written Notes)
 
-#### This repository contains comprehensive notes and practical implementations covering various topics in Data Structures and Algorithms. From theoretical concepts to hands-on coding examples, this repository aims to provide a holistic understanding of DSA.
+Welcome to the ultimate DSA resource! This repository contains comprehensive notes, theoretical breakdowns, and practical Python implementations covering fundamental to advanced Data Structures and Algorithms. 
 
-## **Table of Contents:**
-1. Array & List
-2. Classes & Object
-3. Singly Linked List
-4. Doubly Linked List
-5. Circular Linked List
-6. Circular Doubly Linked List
-7. Stack
-8. Queue
-9. Deque
-10. Priority Queue
-11. Recursion
-12. Tree
-13. Graph
-14. Sorting
-15. Heap
-16. Searching
-17. Hashing
-18. Collision
-19. Time Complexity
+Whether you are prepping for interviews or building core software engineering skills, these resources serve as your perfect guide.
 
-## **Notes:**
-* Each notebook provides detailed explanations along with practical code examples for better understanding.
-* These resources are designed to supplement learning and serve as a quick reference for DSA concepts.
-  
-## Thanks
-=======
-# Complete-DSA-in-Python
+---
 
+## 📌 Table of Contents
+
+Click on any topic to explore its implementations and notes:
+
+| No. | 📂 Topic | No. | 📂 Topic |
+| :---: | :--- | :---: | :--- |
+| 1️⃣ | [Array & List](#-topic-overview) | 2️⃣ | [Classes & Objects](#-topic-overview) |
+| 3️⃣ | [Singly Linked List](#-topic-overview) | 4️⃣ | [Doubly Linked List](#-topic-overview) |
+| 5️⃣ | [Circular Linked List](#-topic-overview) | 6️⃣ | [Circular Doubly Linked List](#-topic-overview) |
+| 7️⃣ | [Stack](#-topic-overview) | 8️⃣ | [Queue](#-topic-overview) |
+| 9️⃣ | [Deque](#-topic-overview) | 🔟 | [Priority Queue](#-topic-overview) |
+| 11 | [Recursion](#-topic-overview) | 12 | [Tree](#-topic-overview) |
+| 13 | [Graph](#-topic-overview) | 14 | [Sorting](#-topic-overview) |
+| 15 | [Heap](#-topic-overview) | 16 | [Searching](#-topic-overview) |
+| 17 | [Hashing](#-topic-overview) | 18 | [Collision](#-topic-overview) |
+| 19 | [Time Complexity](#-topic-overview) | | |
+
+---
+
+## 📝 About the Resources & Hand-Written Notes
+
+* 📖 **Detailed Explanations:** Every directory contains conceptual breakdowns paired with practical code implementations.
+* ✍️ **Hand-Written Notes:** Complex topics feature supplementary visual notes to make intuition-building effortless.
+* ⚡ **Quick Reference:** Designed to serve as a fast revision sheet right before coding interviews or exams.
+
+---
+
+## 🚀 How to Navigate this Repo
+
+1. **Clone the Repository:**
+   ```bash
+   git clone [https://github.com/rudramoradiya/Complete-DSA-in-Python.git](https://github.com/rudramoradiya/Complete-DSA-in-Python.git)
