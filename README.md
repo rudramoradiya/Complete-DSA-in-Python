@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Data Structure and Algorithms in Python with Hand-Written Notes
 
 #### This repository contains comprehensive notes and practical implementations covering various topics in Data Structures and Algorithms. From theoretical concepts to hands-on coding examples, this repository aims to provide a holistic understanding of DSA.
@@ -34,3 +35,6 @@
 
 
 ## Thanks
+=======
+# Complete-DSA-in-Python
+>>>>>>> a9dfeea8db8d71bfdb9df639a0a53075f16c9d7f
